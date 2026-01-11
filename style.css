@@ -1,0 +1,30 @@
+h1{
+    color: darkblue;
+    background-color: aqua;
+    font-family: cursive;
+    text-align: center;
+}
+h3{
+    color: rgb(61, 8, 8);
+    background-color: bisque;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+p{
+    color: rgb(231, 242, 191);
+}
+b{
+    color: rgb(216, 195, 236);
+}
+ul{
+    color: seashell;
+    list-style-type: circle;
+}
+.hii{
+    color: cyan;
+    font-family:monospace;
+    font-size: 10px;
+}
+*{
+    background-color: black;
+    margin-left:10px;
+}
